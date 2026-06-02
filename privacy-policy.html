@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade — SamRemote</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0d0f12;
+      --card: #161a20;
+      --text: #e8eaed;
+      --muted: #9aa0a6;
+      --accent: #4fc3f7;
+      --border: #2a2f38;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f5f7fa;
+        --card: #ffffff;
+        --text: #1a1a1a;
+        --muted: #5f6368;
+        --border: #dadce0;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      padding: 2rem 1.5rem 1rem;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    h1 { font-size: 1.75rem; margin: 0 0 0.25rem; }
+    .subtitle { color: var(--muted); margin: 0 0 1.25rem; }
+    nav {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    nav button {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    nav button.active {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 1.5rem 3rem;
+    }
+    section {
+      display: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem 1.75rem;
+    }
+    section.active { display: block; }
+    h2 { font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
+    h2:first-child { margin-top: 0; }
+    p, li { color: var(--text); }
+    ul { padding-left: 1.25rem; }
+    a { color: var(--accent); }
+    footer {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 1.5rem 2rem;
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SamRemote</h1>
+    <p class="subtitle">Política de Privacidade / Privacy Policy / Política de Privacidad</p>
+    <nav aria-label="Idioma">
+      <button type="button" class="active" data-lang="pt">Português</button>
+      <button type="button" data-lang="en">English</button>
+      <button type="button" data-lang="es">Español</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="pt" class="active" lang="pt-BR">
+      <p><strong>Última atualização:</strong> 2 de junho de 2026</p>
+      <p>
+        O <strong>SamRemote</strong> (“app”) é desenvolvido por Rafael Scane / RSC Digital
+        (“nós”). Este documento descreve como o app trata informações quando você o utiliza
+        para controlar uma Samsung Smart TV na sua rede local.
+      </p>
+
+      <h2>1. Resumo</h2>
+      <p>
+        O SamRemote funciona inteiramente na sua rede Wi‑Fi local. <strong>Não coletamos,
+        armazenamos nem transmitimos seus dados para servidores do desenvolvedor.</strong>
+        Não há backend, analytics ou publicidade de terceiros no app.
+      </p>
+
+      <h2>2. Dados armazenados no seu dispositivo</h2>
+      <p>Para funcionar, o app salva localmente no celular (via armazenamento interno do sistema):</p>
+      <ul>
+        <li>Endereço IP, nome e identificadores da TV Samsung (modelo, DUID, MAC Wi‑Fi quando disponíveis)</li>
+        <li>Token de autorização de pareamento com a TV</li>
+        <li>Lista de TVs salvas e data da última conexão</li>
+        <li>Data do primeiro uso e status do período de avaliação gratuita de 24 horas</li>
+        <li>Indicação de compra do acesso vitalício (<code>samremote_lifetime</code>)</li>
+      </ul>
+      <p>Esses dados permanecem no seu aparelho e podem ser removidos desinstalando o app.</p>
+
+      <h2>3. Comunicação de rede</h2>
+      <p>O app utiliza a rede local para:</p>
+      <ul>
+        <li>Descobrir TVs Samsung na mesma rede Wi‑Fi (SSDP e varredura local)</li>
+        <li>Conectar-se à TV via WebSocket e HTTP na rede local (portas padrão Samsung)</li>
+        <li>Enviar comandos de controle remoto, teclado e touchpad</li>
+      </ul>
+      <p>
+        A comunicação ocorre <strong>apenas entre seu celular e sua TV</strong>, na rede em que
+        ambos estão conectados. O app não envia essas informações para a internet.
+      </p>
+
+      <h2>4. Compras no app</h2>
+      <p>
+        Compras são processadas pela <strong>Google Play Store</strong> (Android) ou
+        <strong>App Store</strong> (iOS). Não recebemos nem armazenamos dados de cartão de
+        crédito ou pagamento. Apenas registramos localmente se a compra vitalícia foi concluída.
+      </p>
+
+      <h2>5. Permissões do Android</h2>
+      <ul>
+        <li><strong>Internet / rede:</strong> comunicação com a TV na rede local</li>
+        <li><strong>Estado da rede e Wi‑Fi:</strong> descoberta de dispositivos na rede</li>
+        <li><strong>Faturamento (Billing):</strong> compra in-app do acesso vitalício</li>
+      </ul>
+
+      <h2>6. Crianças</h2>
+      <p>O app não se destina especificamente a crianças menores de 13 anos e não coleta dados pessoais de forma intencional.</p>
+
+      <h2>7. Alterações</h2>
+      <p>Podemos atualizar esta política. A data da última revisão será indicada no topo desta página.</p>
+
+      <h2>8. Contato</h2>
+      <p>Dúvidas sobre privacidade: <a href="mailto:rscanesilva.dev@gmail.com">rscanesilva.dev@gmail.com</a></p>
+    </section>
+
+    <section id="en" lang="en">
+      <p><strong>Last updated:</strong> June 2, 2026</p>
+      <p>
+        <strong>SamRemote</strong> (“the app”) is developed by Rafael Scane / RSC Digital
+        (“we”). This policy describes how the app handles information when you use it to
+        control a Samsung Smart TV on your local network.
+      </p>
+
+      <h2>1. Summary</h2>
+      <p>
+        SamRemote works entirely on your local Wi‑Fi network. <strong>We do not collect,
+        store, or transmit your data to developer servers.</strong> There is no backend,
+        analytics, or third-party advertising in the app.
+      </p>
+
+      <h2>2. Data stored on your device</h2>
+      <p>To function, the app saves locally on your phone:</p>
+      <ul>
+        <li>IP address, name, and identifiers of your Samsung TV (model, DUID, Wi‑Fi MAC when available)</li>
+        <li>TV pairing authorization token</li>
+        <li>Saved TV list and last connection date</li>
+        <li>First launch date and free 24-hour trial status</li>
+        <li>Lifetime purchase status (<code>samremote_lifetime</code>)</li>
+      </ul>
+      <p>This data stays on your device and can be removed by uninstalling the app.</p>
+
+      <h2>3. Network communication</h2>
+      <p>The app uses the local network to:</p>
+      <ul>
+        <li>Discover Samsung TVs on the same Wi‑Fi (SSDP and local scan)</li>
+        <li>Connect to the TV via WebSocket and HTTP on the local network</li>
+        <li>Send remote control, keyboard, and touchpad commands</li>
+      </ul>
+      <p>
+        Communication occurs <strong>only between your phone and your TV</strong> on the
+        network they share. The app does not send this information to the internet.
+      </p>
+
+      <h2>4. In-app purchases</h2>
+      <p>
+        Purchases are processed by the <strong>Google Play Store</strong> (Android) or
+        <strong>App Store</strong> (iOS). We do not receive or store payment card data.
+        We only store locally whether the lifetime purchase was completed.
+      </p>
+
+      <h2>5. Android permissions</h2>
+      <ul>
+        <li><strong>Internet / network:</strong> communication with the TV on the local network</li>
+        <li><strong>Network and Wi‑Fi state:</strong> device discovery on the network</li>
+        <li><strong>Billing:</strong> in-app purchase for lifetime access</li>
+      </ul>
+
+      <h2>6. Children</h2>
+      <p>The app is not directed at children under 13 and does not knowingly collect personal data from them.</p>
+
+      <h2>7. Changes</h2>
+      <p>We may update this policy. The last revision date will be shown at the top of this page.</p>
+
+      <h2>8. Contact</h2>
+      <p>Privacy questions: <a href="mailto:rscanesilva.dev@gmail.com">rscanesilva.dev@gmail.com</a></p>
+    </section>
+
+    <section id="es" lang="es">
+      <p><strong>Última actualización:</strong> 2 de junio de 2026</p>
+      <p>
+        <strong>SamRemote</strong> (“la app”) es desarrollada por Rafael Scane / RSC Digital
+        (“nosotros”). Esta política describe cómo la app trata la información cuando la usas
+        para controlar una Samsung Smart TV en tu red local.
+      </p>
+
+      <h2>1. Resumen</h2>
+      <p>
+        SamRemote funciona completamente en tu red Wi‑Fi local. <strong>No recopilamos,
+        almacenamos ni transmitimos tus datos a servidores del desarrollador.</strong>
+        No hay backend, analíticas ni publicidad de terceros en la app.
+      </p>
+
+      <h2>2. Datos almacenados en tu dispositivo</h2>
+      <p>Para funcionar, la app guarda localmente en el teléfono:</p>
+      <ul>
+        <li>Dirección IP, nombre e identificadores de la TV Samsung (modelo, DUID, MAC Wi‑Fi cuando esté disponible)</li>
+        <li>Token de autorización de emparejamiento con la TV</li>
+        <li>Lista de TVs guardadas y fecha de última conexión</li>
+        <li>Fecha del primer uso y estado de la prueba gratuita de 24 horas</li>
+        <li>Estado de la compra de acceso vitalicio (<code>samremote_lifetime</code>)</li>
+      </ul>
+      <p>Estos datos permanecen en tu dispositivo y se eliminan al desinstalar la app.</p>
+
+      <h2>3. Comunicación de red</h2>
+      <p>La app utiliza la red local para:</p>
+      <ul>
+        <li>Descubrir TVs Samsung en la misma Wi‑Fi (SSDP y escaneo local)</li>
+        <li>Conectarse a la TV vía WebSocket y HTTP en la red local</li>
+        <li>Enviar comandos de control remoto, teclado y touchpad</li>
+      </ul>
+      <p>
+        La comunicación ocurre <strong>solo entre tu teléfono y tu TV</strong> en la red
+        compartida. La app no envía esta información a internet.
+      </p>
+
+      <h2>4. Compras dentro de la app</h2>
+      <p>
+        Las compras son procesadas por <strong>Google Play Store</strong> (Android) o
+        <strong>App Store</strong> (iOS). No recibimos ni almacenamos datos de tarjeta.
+        Solo guardamos localmente si se completó la compra vitalicia.
+      </p>
+
+      <h2>5. Permisos de Android</h2>
+      <ul>
+        <li><strong>Internet / red:</strong> comunicación con la TV en la red local</li>
+        <li><strong>Estado de red y Wi‑Fi:</strong> descubrimiento de dispositivos</li>
+        <li><strong>Facturación (Billing):</strong> compra in-app de acceso vitalicio</li>
+      </ul>
+
+      <h2>6. Menores</h2>
+      <p>La app no está dirigida a menores de 13 años y no recopila datos personales de forma intencional.</p>
+
+      <h2>7. Cambios</h2>
+      <p>Podemos actualizar esta política. La fecha de la última revisión se indicará al inicio de esta página.</p>
+
+      <h2>8. Contacto</h2>
+      <p>Consultas sobre privacidad: <a href="mailto:rscanesilva.dev@gmail.com">rscanesilva.dev@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    SamRemote · com.rsctechnology.samremote · © 2026 RSC Digital
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll('nav button');
+    const sections = document.querySelectorAll('main section');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        buttons.forEach((b) => b.classList.toggle('active', b === btn));
+        sections.forEach((s) => s.classList.toggle('active', s.id === lang));
+        document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang === 'es' ? 'es' : 'en';
+      });
+    });
+  </script>
+</body>
+</html>
